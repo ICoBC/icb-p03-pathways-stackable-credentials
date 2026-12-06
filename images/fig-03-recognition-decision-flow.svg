@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Recognition decision flow</title>
+  <desc>A learner brings a credential. A first decision asks whether it is one of your own credentials. If yes, it counts directly. If no, a second decision asks whether an agreed equivalence exists. If yes, it counts by equivalence. If no, the learner can request individual assessment, and a person decides. The learner can appeal a refusal.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <g font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">
+    <rect x="30" y="170" width="140" height="60" rx="6" fill="#02375B"/>
+    <text x="100" y="196" text-anchor="middle" fill="#FFFFFF">Learner brings</text>
+    <text x="100" y="216" text-anchor="middle" fill="#FFFFFF">a credential</text>
+    <rect x="210" y="160" width="150" height="80" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+    <text x="285" y="195" text-anchor="middle">Is it one of our</text>
+    <text x="285" y="215" text-anchor="middle">own credentials?</text>
+    <rect x="410" y="40" width="190" height="60" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+    <text x="505" y="76" text-anchor="middle">Counts directly</text>
+    <rect x="410" y="160" width="150" height="80" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+    <text x="485" y="195" text-anchor="middle">Agreed</text>
+    <text x="485" y="215" text-anchor="middle">equivalence?</text>
+    <rect x="620" y="160" width="160" height="80" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+    <text x="700" y="195" text-anchor="middle">Counts by</text>
+    <text x="700" y="215" text-anchor="middle">equivalence</text>
+    <rect x="410" y="300" width="190" height="70" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+    <text x="505" y="330" text-anchor="middle">Individual assessment</text>
+    <text x="505" y="350" text-anchor="middle">by a person</text>
+    <rect x="620" y="300" width="160" height="70" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+    <text x="700" y="330" text-anchor="middle">Decision and</text>
+    <text x="700" y="350" text-anchor="middle">appeals route</text>
+    <line x1="170" y1="200" x2="210" y2="200" stroke="#02375B" stroke-width="2"/>
+    <line x1="285" y1="160" x2="285" y2="70" stroke="#02375B" stroke-width="2"/>
+    <line x1="285" y1="70" x2="410" y2="70" stroke="#02375B" stroke-width="2"/>
+    <text x="298" y="120" font-size="14">Yes</text>
+    <line x1="360" y1="200" x2="410" y2="200" stroke="#02375B" stroke-width="2"/>
+    <text x="372" y="190" font-size="14">No</text>
+    <line x1="560" y1="200" x2="620" y2="200" stroke="#02375B" stroke-width="2"/>
+    <text x="572" y="190" font-size="14">Yes</text>
+    <line x1="485" y1="240" x2="485" y2="300" stroke="#02375B" stroke-width="2"/>
+    <text x="495" y="272" font-size="14">No</text>
+    <line x1="600" y1="335" x2="620" y2="335" stroke="#02375B" stroke-width="2"/>
+  </g>
+</svg>

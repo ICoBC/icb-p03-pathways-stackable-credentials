@@ -4,6 +4,7 @@ email:    info@icobc.net
 version:  1.0.0
 language: en
 narrator: UK English Female
+logo:     images/ICoBC_Logo_Colour.svg
 comment:  A practice course in which programme leads design a pathway of stackable credentials, set rules and recognition, represent the pathway in metadata and test it against learner workload.
 
 @style
@@ -73,8 +74,7 @@ A pathway has four parts:
 
 The word "stackable" describes credentials designed so that smaller ones count toward larger ones. Not every set of related credentials is stackable. Stackability is a design decision, and it must be stated in rules that learners, assessors and systems can read.
 
-The EU Council Recommendation on micro-credentials (2022) describes micro-credentials as records of learning outcomes from a short learning experience, and it encourages designs that allow credentials to be combined and to build toward larger ones. It is a stable reference for this topic. Check the current text and any national transpositions that apply to you. <!-- VERIFY: confirm the exact wording of the Recommendation on stackability and the current state of national transpositions before publishing. -->
-
+The EU Council Recommendation on micro-credentials (2022) describes micro-credentials as records of learning outcomes from a short learning experience, and it encourages designs that allow credentials to be combined and to build toward larger ones. It is a stable reference for this topic. Check the current text and any national transpositions that apply to you.
 ### Why build a pathway
 
 Pathways create value in different ways for different parties.
@@ -121,32 +121,9 @@ If you cannot answer the third question, you may not need a stackable design. A 
 In both cases, the destination came first.
 
 <div>
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Stack from three badges to a larger credential</title>
-  <desc>Three smaller credentials labelled Credential A, B and C sit side by side and arrows lead up into one larger box labelled Larger credential. A navy circle on the left labelled Earner shows who moves through the stack.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <g font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B">
-    <circle cx="80" cy="330" r="34" fill="#02375B"/>
-    <text x="80" y="392" text-anchor="middle">Earner</text>
-    <rect x="170" y="290" width="150" height="80" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-    <text x="245" y="326" text-anchor="middle">Credential A</text>
-    <text x="245" y="350" text-anchor="middle" font-size="14">20 hours</text>
-    <rect x="360" y="290" width="150" height="80" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-    <text x="435" y="326" text-anchor="middle">Credential B</text>
-    <text x="435" y="350" text-anchor="middle" font-size="14">20 hours</text>
-    <rect x="550" y="290" width="150" height="80" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-    <text x="625" y="326" text-anchor="middle">Credential C</text>
-    <text x="625" y="350" text-anchor="middle" font-size="14">20 hours</text>
-    <line x1="114" y1="330" x2="166" y2="330" stroke="#02375B" stroke-width="2"/>
-    <line x1="245" y1="286" x2="360" y2="170" stroke="#02375B" stroke-width="2"/>
-    <line x1="435" y1="286" x2="435" y2="174" stroke="#02375B" stroke-width="2"/>
-    <line x1="625" y1="286" x2="510" y2="170" stroke="#02375B" stroke-width="2"/>
-    <rect x="300" y="70" width="270" height="100" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-    <text x="435" y="112" text-anchor="middle">Larger credential</text>
-    <text x="435" y="140" text-anchor="middle" font-size="14" fill="#4F6576">A + B + C (illustrative hours)</text>
-    <text x="400" y="44" text-anchor="middle" font-size="18">Three credentials stack into one larger credential</text>
-  </g>
-</svg>
+
+![Stack from three badges to a larger credential](images/fig-01-stack-from-three-badges-to-a.svg)
+
 </div>
 
 **Practice activity: Destination and value sentence**
@@ -262,8 +239,7 @@ Alignment targets tell others what your credentials relate to. Typical targets i
 - a qualification standard or level in a national or regional framework;
 - the credit system of a provider or institution.
 
-At L3 you decide the alignment targets for the pathway and record them. For European contexts, the European Learning Model and European Digital Credentials for Learning offer a shared way to describe learning outcomes, credentials and their relation to frameworks. They are in use across institutions in Europe. Check which national or institutional profiles apply to you. <!-- VERIFY: confirm current ELM and European Digital Credentials for Learning specification versions and any national profiles before publishing. -->
-
+At L3 you decide the alignment targets for the pathway and record them. For European contexts, the European Learning Model and European Digital Credentials for Learning offer a shared way to describe learning outcomes, credentials and their relation to frameworks. They are in use across institutions in Europe. Check which national or institutional profiles apply to you.
 Choose targets that your audience recognises. A target nobody uses adds no value, even if it is technically correct.
 
 ### Exit points and stopping points
@@ -283,58 +259,9 @@ Each stopping point should hold a claim you can defend without the rest of the p
 *University.* The continuing-education unit (illustrative) designs the data literacy route as a linear stack with an optional layer. "Working with data" comes first, then "Communicating with data", then "Ethics of data use". The final exit is the Postgraduate Certificate in Data Literacy. The alignment target is the qualification's published learning outcomes. A learner who stops after the second credential holds two recognised credentials but not the certificate.
 
 <div>
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Four stacking models</title>
-  <desc>Four small panels show the stacking models. Linear stack shows three boxes in a row joined by arrows. Core plus electives shows two core boxes and a choice of two electives. Free combination shows four loose boxes with a note any three. Layered levels shows three boxes stacked from foundation to advanced.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <g font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">
-    <rect x="20" y="20" width="370" height="195" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-    <text x="40" y="48" font-size="16">1. Linear stack</text>
-    <rect x="40" y="90" width="90" height="50" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-    <text x="85" y="120" text-anchor="middle">A</text>
-    <rect x="160" y="90" width="90" height="50" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-    <text x="205" y="120" text-anchor="middle">B</text>
-    <rect x="280" y="90" width="90" height="50" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-    <text x="325" y="120" text-anchor="middle">C</text>
-    <line x1="130" y1="115" x2="160" y2="115" stroke="#02375B" stroke-width="2"/>
-    <line x1="250" y1="115" x2="280" y2="115" stroke="#02375B" stroke-width="2"/>
-    <text x="40" y="190" fill="#4F6576">Fixed order</text>
 
-    <rect x="410" y="20" width="370" height="195" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-    <text x="430" y="48" font-size="16">2. Core plus electives</text>
-    <rect x="430" y="80" width="90" height="40" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-    <text x="475" y="105" text-anchor="middle">Core 1</text>
-    <rect x="430" y="130" width="90" height="40" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-    <text x="475" y="155" text-anchor="middle">Core 2</text>
-    <rect x="620" y="80" width="130" height="40" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-    <text x="685" y="105" text-anchor="middle">Elective X</text>
-    <rect x="620" y="130" width="130" height="40" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-    <text x="685" y="155" text-anchor="middle">Elective Y</text>
-    <text x="570" y="195" text-anchor="middle" fill="#4F6576">Core, then choose one</text>
+![Four stacking models](images/fig-02-four-stacking-models.svg)
 
-    <rect x="20" y="235" width="370" height="195" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-    <text x="40" y="263" font-size="16">3. Free combination</text>
-    <rect x="40" y="290" width="75" height="40" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-    <text x="77" y="315" text-anchor="middle">P</text>
-    <rect x="130" y="290" width="75" height="40" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-    <text x="167" y="315" text-anchor="middle">Q</text>
-    <rect x="220" y="290" width="75" height="40" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-    <text x="257" y="315" text-anchor="middle">R</text>
-    <rect x="310" y="290" width="60" height="40" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-    <text x="340" y="315" text-anchor="middle">S</text>
-    <text x="40" y="405" fill="#4F6576">Any three of four</text>
-
-    <rect x="410" y="235" width="370" height="195" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-    <text x="430" y="263" font-size="16">4. Layered levels</text>
-    <rect x="430" y="365" width="200" height="38" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-    <text x="530" y="389" text-anchor="middle">Foundation</text>
-    <rect x="450" y="320" width="200" height="38" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-    <text x="550" y="344" text-anchor="middle">Practitioner</text>
-    <rect x="470" y="275" width="200" height="38" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-    <text x="570" y="299" text-anchor="middle">Advanced</text>
-    <text x="690" y="389" fill="#4F6576">Up the ladder</text>
-  </g>
-</svg>
 </div>
 
 ### AI-generated suggestions as a starting point
@@ -447,8 +374,7 @@ Write each rule as a short, testable sentence. A good test is: could two differe
 
 Credits and recognition decide what happens when a learner brings credentials from outside your pathway or wants to move to another one.
 
-**Credit** is a unit of value that a provider or system assigns to learning, often linked to notional hours. If you use credits, state the basis and the system. Many institutions use a formal credit system and have rules about how much credit a qualification can receive from earlier learning. Check your own institution's regulations and, for European higher education, the relevant credit system documents. <!-- VERIFY: confirm the applicable credit system and any national or institutional limits on credit from prior learning before publishing. -->
-
+**Credit** is a unit of value that a provider or system assigns to learning, often linked to notional hours. If you use credits, state the basis and the system. Many institutions use a formal credit system and have rules about how much credit a qualification can receive from earlier learning. Check your own institution's regulations and, for European higher education, the relevant credit system documents.
 **Recognition** is a decision that a credential or prior learning counts toward a step in your pathway. Typical arrangements:
 
 - **Direct recognition:** your own credentials count automatically.
@@ -498,49 +424,13 @@ Keep it short enough that a learner will read it. A rules document that nobody r
 
 - Prerequisite: none for the first credential, which is open to any applicant with a first degree or equivalent professional experience.
 - Combination rule: all three credentials are required for the Postgraduate Certificate.
-- Time rule: credentials count for five years, in line with the unit's regulations. <!-- VERIFY: align with the institution's actual regulations. -->
-- Credit: each credential carries credits in the institution's credit system, and the total matches the certificate. Numbers are set by the institution.
+- Time rule: credentials count for five years, in line with the unit's regulations.- Credit: each credential carries credits in the institution's credit system, and the total matches the certificate. Numbers are set by the institution.
 - Recognition: individual assessment of prior learning is allowed for one of the three credentials. The decision follows the institution's usual recognition procedure.
 
 <div>
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Recognition decision flow</title>
-  <desc>A learner brings a credential. A first decision asks whether it is one of your own credentials. If yes, it counts directly. If no, a second decision asks whether an agreed equivalence exists. If yes, it counts by equivalence. If no, the learner can request individual assessment, and a person decides. The learner can appeal a refusal.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <g font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">
-    <rect x="30" y="170" width="140" height="60" rx="6" fill="#02375B"/>
-    <text x="100" y="196" text-anchor="middle" fill="#FFFFFF">Learner brings</text>
-    <text x="100" y="216" text-anchor="middle" fill="#FFFFFF">a credential</text>
-    <rect x="210" y="160" width="150" height="80" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-    <text x="285" y="195" text-anchor="middle">Is it one of our</text>
-    <text x="285" y="215" text-anchor="middle">own credentials?</text>
-    <rect x="410" y="40" width="190" height="60" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-    <text x="505" y="76" text-anchor="middle">Counts directly</text>
-    <rect x="410" y="160" width="150" height="80" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-    <text x="485" y="195" text-anchor="middle">Agreed</text>
-    <text x="485" y="215" text-anchor="middle">equivalence?</text>
-    <rect x="620" y="160" width="160" height="80" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-    <text x="700" y="195" text-anchor="middle">Counts by</text>
-    <text x="700" y="215" text-anchor="middle">equivalence</text>
-    <rect x="410" y="300" width="190" height="70" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-    <text x="505" y="330" text-anchor="middle">Individual assessment</text>
-    <text x="505" y="350" text-anchor="middle">by a person</text>
-    <rect x="620" y="300" width="160" height="70" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-    <text x="700" y="330" text-anchor="middle">Decision and</text>
-    <text x="700" y="350" text-anchor="middle">appeals route</text>
-    <line x1="170" y1="200" x2="210" y2="200" stroke="#02375B" stroke-width="2"/>
-    <line x1="285" y1="160" x2="285" y2="70" stroke="#02375B" stroke-width="2"/>
-    <line x1="285" y1="70" x2="410" y2="70" stroke="#02375B" stroke-width="2"/>
-    <text x="298" y="120" font-size="14">Yes</text>
-    <line x1="360" y1="200" x2="410" y2="200" stroke="#02375B" stroke-width="2"/>
-    <text x="372" y="190" font-size="14">No</text>
-    <line x1="560" y1="200" x2="620" y2="200" stroke="#02375B" stroke-width="2"/>
-    <text x="572" y="190" font-size="14">Yes</text>
-    <line x1="485" y1="240" x2="485" y2="300" stroke="#02375B" stroke-width="2"/>
-    <text x="495" y="272" font-size="14">No</text>
-    <line x1="600" y1="335" x2="620" y2="335" stroke="#02375B" stroke-width="2"/>
-  </g>
-</svg>
+
+![Recognition decision flow](images/fig-03-recognition-decision-flow.svg)
+
 </div>
 
 **Practice activity: Draft the rules document**
@@ -653,8 +543,7 @@ For the larger credential, record the rule that combines the parts, for example 
 
 You do not need to invent your own structure. Shared data models exist for this purpose.
 
-The European Learning Model (ELM) is a data model for describing learning opportunities, qualifications, learning outcomes, assessment and related information. European Digital Credentials for Learning use it to issue credentials that wallets and systems can exchange. Institutions across Europe use them. The ELM also served as the data model for education credentials in the DC4EU wallet pilot. Check the current specifications and your national or institutional profiles. <!-- VERIFY: confirm current ELM version, how stacking or "part of" relationships are expressed in the model, and any profile your institution must follow. -->
-
+The European Learning Model (ELM) is a data model for describing learning opportunities, qualifications, learning outcomes, assessment and related information. European Digital Credentials for Learning use it to issue credentials that wallets and systems can exchange. Institutions across Europe use them. The ELM also served as the data model for education credentials in the DC4EU wallet pilot. Check the current specifications and your national or institutional profiles.
 Other credential standards from standards bodies also describe achievements and relationships between them. Choose the model your issuing platform and your audience use. Vendor-neutral means describing the data, not tying the design to one product.
 
 If your platform does not support pathway relationships fully, keep the rules in a published document and link to it from each credential. A human-readable fallback is better than missing information.
@@ -688,36 +577,9 @@ The visual map, the rules document and the metadata describe the same pathway. T
 *University.* The programme lead at the continuing-education unit (illustrative) records the three short credentials and the certificate using the institution's chosen learning model. Each short credential states that it is part of the certificate. The certificate records the rule "all three required" and its alignment to the published qualification outcomes. The registrar checks that the identifiers match those in the student record system.
 
 <div>
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Pathway relationships in metadata</title>
-  <desc>Two credential records, Credential A and Credential B, each have fields for identifier, requires and part of. An arrow from Credential A to Credential B is labelled leads to. Both records point to a larger credential record labelled part of. A separate box labelled Framework or role profile is linked to the larger credential with the label aligned to.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <g font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">
-    <rect x="40" y="240" width="220" height="130" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-    <text x="150" y="268" text-anchor="middle" font-size="16">Credential A</text>
-    <text x="60" y="296">id: a-001</text>
-    <text x="60" y="318">requires: none</text>
-    <text x="60" y="340">part of: larger-001</text>
-    <rect x="320" y="240" width="220" height="130" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-    <text x="430" y="268" text-anchor="middle" font-size="16">Credential B</text>
-    <text x="340" y="296">id: b-001</text>
-    <text x="340" y="318">requires: a-001</text>
-    <text x="340" y="340">part of: larger-001</text>
-    <line x1="260" y1="305" x2="320" y2="305" stroke="#02375B" stroke-width="2"/>
-    <text x="268" y="294" font-size="14">leads to</text>
-    <rect x="180" y="60" width="260" height="100" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-    <text x="310" y="92" text-anchor="middle" font-size="16">Larger credential</text>
-    <text x="310" y="118" text-anchor="middle">id: larger-001</text>
-    <text x="310" y="140" text-anchor="middle">rule: A and B</text>
-    <line x1="150" y1="240" x2="250" y2="160" stroke="#02375B" stroke-width="2"/>
-    <line x1="430" y1="240" x2="370" y2="160" stroke="#02375B" stroke-width="2"/>
-    <rect x="570" y="60" width="200" height="100" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-    <text x="670" y="100" text-anchor="middle">Framework or</text>
-    <text x="670" y="122" text-anchor="middle">role profile</text>
-    <line x1="440" y1="110" x2="570" y2="110" stroke="#02375B" stroke-width="2"/>
-    <text x="456" y="100" font-size="14">aligned to</text>
-  </g>
-</svg>
+
+![Pathway relationships in metadata](images/fig-04-pathway-relationships-in-met.svg)
+
 </div>
 
 **Practice activity: Write the metadata table**
@@ -851,42 +713,9 @@ An AI assistant can help you draft learner personas, generate edge cases for you
 *University.* The programme lead at the continuing-education unit (illustrative) walks a part-time student persona through the three credentials. Each takes about 60 hours (illustrative), and the plan runs over 12 months, about 3.5 hours a week. A learner with a full-time job says two credentials overlap in the same teaching weeks. The lead changes the schedule so that no learner needs to study two credentials in parallel. A review with an employer partner shows that the second credential is the one they value most as a standalone item, so the lead marks it as a named intermediate exit.
 
 <div>
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Pathway map with entry and exit points</title>
-  <desc>A pathway map runs from left to right. Two entry points on the left, one for learners with no prior credential and one for learners with prior recognised learning, lead into Credential 1. Credential 1 leads to Credential 2. Credential 2 leads to Credential 3 or Credential 4 as a choice. Credential 2 also has an intermediate exit labelled stop here with a useful credential. Credentials 3 and 4 both lead to the final exit labelled larger credential or role.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <g font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">
-    <rect x="20" y="90" width="140" height="60" rx="6" fill="#02375B"/>
-    <text x="90" y="116" text-anchor="middle" fill="#FFFFFF">Entry 1:</text>
-    <text x="90" y="136" text-anchor="middle" fill="#FFFFFF">no prior credential</text>
-    <rect x="20" y="280" width="140" height="60" rx="6" fill="#02375B"/>
-    <text x="90" y="306" text-anchor="middle" fill="#FFFFFF">Entry 2:</text>
-    <text x="90" y="326" text-anchor="middle" fill="#FFFFFF">recognised learning</text>
-    <rect x="210" y="180" width="130" height="60" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-    <text x="275" y="216" text-anchor="middle">Credential 1</text>
-    <rect x="390" y="180" width="130" height="60" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-    <text x="455" y="216" text-anchor="middle">Credential 2</text>
-    <rect x="570" y="90" width="110" height="50" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-    <text x="625" y="120" text-anchor="middle">Credential 3</text>
-    <rect x="570" y="280" width="110" height="50" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-    <text x="625" y="310" text-anchor="middle">Credential 4</text>
-    <rect x="690" y="180" width="100" height="60" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-    <text x="740" y="206" text-anchor="middle">Final exit:</text>
-    <text x="740" y="226" text-anchor="middle">role</text>
-    <rect x="390" y="350" width="170" height="60" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2" stroke-dasharray="6 4"/>
-    <text x="475" y="376" text-anchor="middle">Intermediate exit:</text>
-    <text x="475" y="396" text-anchor="middle">stop with a useful credential</text>
-    <line x1="160" y1="120" x2="210" y2="195" stroke="#02375B" stroke-width="2"/>
-    <line x1="160" y1="310" x2="210" y2="225" stroke="#02375B" stroke-width="2"/>
-    <line x1="340" y1="210" x2="390" y2="210" stroke="#02375B" stroke-width="2"/>
-    <line x1="520" y1="195" x2="570" y2="120" stroke="#02375B" stroke-width="2"/>
-    <line x1="520" y1="225" x2="570" y2="300" stroke="#02375B" stroke-width="2"/>
-    <line x1="680" y1="120" x2="715" y2="180" stroke="#02375B" stroke-width="2"/>
-    <line x1="680" y1="305" x2="715" y2="240" stroke="#02375B" stroke-width="2"/>
-    <line x1="455" y1="240" x2="455" y2="350" stroke="#02375B" stroke-width="2" stroke-dasharray="6 4"/>
-    <text x="400" y="62" font-size="16">Choice: Credential 3 or Credential 4</text>
-  </g>
-</svg>
+
+![Pathway map with entry and exit points](images/fig-05-pathway-map-with-entry-and-e.svg)
+
 </div>
 
 **Practice activity: Test your pathway**
@@ -1171,12 +1000,9 @@ A gap breaks progression logic. Adding content or a prerequisite closes it, and 
 
 ## Sources and further reading
 
-Status as of November 2026; check before publishing.
+Status: November 2026.
 
-- Council of the European Union. *Council Recommendation of 16 June 2022 on a European approach to micro-credentials for lifelong learning and employability.* Official Journal of the European Union. Use the official text on EUR-Lex and check for Commission implementation reporting and national transpositions. <!-- VERIFY: confirm the title, date and OJ reference against EUR-Lex. -->
-- European Commission. European Learning Model and European Digital Credentials for Learning: official documentation and specifications, published by the Commission. Check the current version and any profiles that apply to your institution or country. <!-- VERIFY: confirm the current specification version and the location of the official documentation. -->
-- European Commission. DC4EU wallet pilot: public information on the use of the European Learning Model as the data model for education credentials. Check current project documentation. <!-- VERIFY: confirm the pilot's current status and public documentation. -->
-- ICoBC. *ICoBC Credentialing Skills Framework (ICSF)* and the *VRITE* quality framework, published by the framework owner, the International Council on Badges and Credentials. Use the current published version.
+- Council of the European Union. *Council Recommendation of 16 June 2022 on a European approach to micro-credentials for lifelong learning and employability.* Official Journal of the European Union. Use the official text on EUR-Lex and check for Commission implementation reporting and national transpositions.- European Commission. European Learning Model and European Digital Credentials for Learning: official documentation and specifications, published by the Commission. Check the current version and any profiles that apply to your institution or country.- European Commission. DC4EU wallet pilot: public information on the use of the European Learning Model as the data model for education credentials. Check current project documentation.- ICoBC. *ICoBC Credentialing Skills Framework (ICSF)* and the *VRITE* quality framework, published by the framework owner, the International Council on Badges and Credentials. Use the current published version.
 - ICoBC. *ICB-P01 Designing a Credential: Claim, Criteria, Evidence and Metadata.* Prerequisite course for this course.
 
-Time-sensitive points in this course: the state of national transpositions of the Council Recommendation, the current version of the European Learning Model specifications and the status of the DC4EU pilot. Status as of November 2026; check before publishing.
+Time-sensitive points in this course: the state of national transpositions of the Council Recommendation, the current version of the European Learning Model specifications and the status of the DC4EU pilot. Status: November 2026.
